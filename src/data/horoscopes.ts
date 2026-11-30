@@ -1,99 +1,99 @@
-// Fichier auto-généré le 11/29/2026}
+// Fichier auto-généré le 11/30/2026}
 export const horoscopes = [
   {
     "slug": "belier",
     "signe": "Bélier",
     "eloCosmique": "2450 – Bonne vibe, les games peuvent tourner à ton avantage.",
-    "prediction": "Aujourd'hui, ton agressivité légendaire sera enfin récompensée. Les ouvertures que tu tentes paieront, tes duels seront remportés avec brio et même tes tentatives de flanquement improbables se transformeront en éliminations épiques. L'audace est ta meilleure amie, alors fonce sans hésiter.",
-    "compatibility": "Les Gémeaux t'apporteront une flexibilité précieuse et les Lions suivront tes charges avec une loyauté surprenante.",
-    "recommendation": "La gloire est à portée de main, mais l'hubris peut être une balle perdue."
+    "prediction": "Le matchmaking semble enfin avoir compris que tu n'es pas là pour faire de la figuration. Tes alliés suivront tes calls comme si leur vie en dépendait, et même ce tir à travers la fumée que tu pensais hasardeux trouvera sa cible. Profites-en, la chance est de ton côté.",
+    "compatibility": "Les Lions t'apporteront un soutien inattendu, et les Sagittaires renforceront ta détermination.",
+    "recommendation": "La confiance est une ressource précieuse, ne la gaspille pas en une seule partie."
   },
   {
     "slug": "taureau",
     "signe": "Taureau",
-    "eloCosmique": "1800 – Journée incertaine, la patience sera mise à l'épreuve.",
-    "prediction": "La patience est une vertu, mais aujourd'hui, elle risque d'être mise à rude épreuve. Tes coéquipiers auront le don de push quand il ne faut pas et de camper quand il le faudrait. Le loot semble t'éviter comme la peste, te laissant avec un équipement douteux à chaque début de partie.",
-    "compatibility": "Les Vierges t'aideront à organiser le chaos et les Cancers sauront apaiser tes frustrations.",
-    "recommendation": "Cultive ta persévérance, mais sache reconnaître quand il est temps de mettre la manette de côté."
+    "eloCosmique": "1200 – Journée incertaine, la prudence est de mise.",
+    "prediction": "Aujourd'hui, l'univers semble tester ta patience. Attends-toi à des coéquipiers qui explorent les recoins les plus insolites de la carte pendant que l'objectif principal est contesté. Le loot sera d'une générosité discutable, offrant exactement ce dont tu n'as pas besoin, quand tu n'en as pas besoin. Respire profondément.",
+    "compatibility": "Les Vierges pourront tempérer ton impatience, tandis que les Capricornes t'aideront à garder un semblant de structure.",
+    "recommendation": "Parfois, le meilleur move est de ne pas jouer du tout."
   },
   {
     "slug": "gemeaux",
     "signe": "Gémeaux",
-    "eloCosmique": "1550 – Journée incertaine, l'instabilité règne sur tes parties.",
-    "prediction": "Ton adaptabilité est habituellement ta force, mais aujourd'hui, elle sera testée par un jeu qui semble changer de règles à chaque partie. Les stratégies adoptées par ton équipe seront aussi volatiles que le vent, et les rotations ennemies te laisseront souvent perplexe. Attends-toi à des rebondissements inattendus.",
-    "compatibility": "Les Balances t'offriront une perspective équilibrée et les Verseaux stimuleront ta créativité tactique.",
-    "recommendation": "La polyvalence est clé, mais parfois, choisir un seul chemin est plus sage."
+    "eloCosmique": "2800 – Excellente, toutes les étoiles s'alignent pour toi.",
+    "prediction": "Ta flexibilité est ta plus grande force aujourd'hui. Que tu doives switcher de rôle à la dernière seconde ou te faufiler derrière les lignes ennemies pour un flanc parfait, tout te réussit. Les décisions rapides paieront et tes prises de risque calculeront toujours. Une performance mémorable en perspective.",
+    "compatibility": "Les Balances équilibreront tes tactiques, et les Verseaux inspireront des stratégies audacieuses.",
+    "recommendation": "L'adaptabilité est la clé, mais n'oublie pas tes propres limites."
   },
   {
     "slug": "cancer",
     "signe": "Cancer",
-    "eloCosmique": "800 – Faible vibe, attention aux décisions hâtives et aux frustrations.",
-    "prediction": "Tes émotions seront aussi instables que la connexion internet d'un joueur en pleine partie classée. Les défaites s'accumuleront, le chat sera un champ de mines verbal et même tes tentatives de jouer safe se solderont par des éliminations inattendues. Prudence est mère de sûreté, ou du moins, de moins de rage.",
-    "compatibility": "Les Scorpions partageront ta frustration, mais les Poissons t'offriront un havre de paix lointain.",
-    "recommendation": "L'écran peut attendre, une pause s'impose avant que l'ire ne prenne le dessus."
+    "eloCosmique": "850 – Faible, attention aux frustrations.",
+    "prediction": "La connexion instable ou les messages du chat qui s'enflamment risquent de miner ton moral dès la première partie. Les tentatives de teamplay sembleront vouées à l'échec et les points stratégiques se déroberont à ton contrôle avec une régularité désarmante. Une journée pour jouer en solo ou pour prendre du recul.",
+    "compatibility": "Les Poissons t'aideront à lâcher prise, mais les Scorpions pourraient amplifier les tensions. Prudence.",
+    "recommendation": "La meilleure défense contre la rage est une bonne pause."
   },
   {
     "slug": "lion",
     "signe": "Lion",
-    "eloCosmique": "2750 – Excellente vibe, le victory screen est à portée de clic.",
-    "prediction": "Le spotlight est sur toi, Roi de la jungle numérique ! Chaque clutch sera épique, chaque appel de ta part sera suivi d'une exécution parfaite par tes alliés. Même ce one-tap que tu tentes pour le fun trouvera sa cible. Profite de cette aura de champion qui te suit.",
-    "compatibility": "Les Béliers amplifient ton audace et les Sagittaires partagent ton appétit de victoire sans faille.",
-    "recommendation": "Rayonne de mille feux, mais n'oublie pas que même un roi a besoin de son trône pour se reposer."
+    "eloCosmique": "2100 – Bonne vibe, des opportunités à saisir.",
+    "prediction": "Ton leadership naturel sera mis à l'épreuve. Attends-toi à devoir porter tes coéquipiers à bout de bras, mais tes initiatives seront récompensées. Un flashplay héroïque pourrait survenir, mais il te coûtera cher en énergie nerveuse. Les moments de gloire seront mérités, pas donnés.",
+    "compatibility": "Les Béliers partageront ton audace, mais les Sagittaires t'aideront à canaliser cette énergie.",
+    "recommendation": "Briller est une chose, mais brûler toutes tes cartouches en est une autre."
   },
   {
     "slug": "vierge",
     "signe": "Vierge",
-    "eloCosmique": "2300 – Bonne vibe, la stratégie prime et paye.",
-    "prediction": "Ta rigueur et ton sens de l'analyse seront tes meilleurs atouts. Les erreurs adverses te sauteront aux yeux, tes placements seront impeccables, et tes rotations millimétrées. Attends-toi à des victoires construites sur une exécution méthodique et une vision de jeu supérieure. La précision paie.",
-    "compatibility": "Les Capricornes apprécient ta méthode et les Taureaux t'apportent une ancre de stabilité en pleine tempête.",
-    "recommendation": "L'organisation mène à la victoire, mais l'imprévu est aussi une donnée."
+    "eloCosmique": "1500 – Journée incertaine, la prudence est conseillée.",
+    "prediction": "Tes analyses fines et ta vision de jeu seront parfois ignorées par des coéquipiers pris de folie. Les plans méticuleusement élaborés s'effondreront pour des raisons futiles, et la précision de tes tirs sera mise à rude épreuve par des hits de registres capricieux. Garde ton calme, la perfection est une illusion aujourd'hui.",
+    "compatibility": "Les Taureaux t'apporteront une stabilité précieuse, et les Capricornes apprécieront ton sens du détail.",
+    "recommendation": "L'imperfection peut aussi être une forme d'art, surtout en jeu."
   },
   {
     "slug": "balance",
     "signe": "Balance",
-    "eloCosmique": "1200 – Journée incertaine, l'équilibre est fragile, surtout en équipe.",
-    "prediction": "L'équilibre que tu recherches tant sera difficile à trouver. Ton équipe oscillera entre des décisions trop agressives et trop passives, te laissant souvent seul face à l'ennemi. Le loot sera déséquilibré, et le cercle te forcera à des choix cornéliens. Essaie de maintenir ton calme malgré les fluctuations.",
-    "compatibility": "Les Gémeaux t'offrent des perspectives différentes, tandis que les Lions t'aideront à trancher dans le vif.",
-    "recommendation": "La juste mesure est une quête, ne la laisse pas t'épuiser."
+    "eloCosmique": "2900 – Excellente, l'harmonie des jeux est avec toi.",
+    "prediction": "Tes décisions stratégiques trouveront un écho parfait auprès de tes alliés, menant à des manœuvres impeccables. Les objectifs tomberont sans effort, et tes déplacements seront d'une fluidité déconcertante, te plaçant toujours au bon endroit au bon moment. La victoire aura un goût doux et équilibré aujourd'hui.",
+    "compatibility": "Les Gémeaux amplifieront ta synergie d'équipe, et les Verseaux t'aideront à penser hors des sentiers battus.",
+    "recommendation": "L'équilibre est une force, use-en avec sagesse et sans modération."
   },
   {
     "slug": "scorpion",
     "signe": "Scorpion",
-    "eloCosmique": "750 – Faible vibe, la journée promet des challenges frustrants.",
-    "prediction": "La journée s'annonce intense et non pas dans le bon sens. Les pièges du matchmaking seront particulièrement retors, te plaçant avec des équipiers qui semblent avoir pour seule mission de te faire perdre patience. Chaque élimination sera arrachée avec difficulté, et les défaites pèseront lourd sur tes nerfs.",
-    "compatibility": "Les Cancers comprendront ton irritation, mais seuls les Capricornes t'inciteront à persévérer sans te consumer.",
-    "recommendation": "Le venin de la déception peut être évité si tu laisses l'écran se reposer."
+    "eloCosmique": "600 – Faible, gare aux situations tendues.",
+    "prediction": "Les duels semblent tourner en la défaveur même quand tu as l'avantage numérique, et les décisions audacieuses se retourneront contre toi avec un timing diabolique. Les embuscades se transformeront en pièges, et les tentatives de flank finiront souvent en regrettable isolation. Mieux vaut cultiver la discrétion aujourd'hui.",
+    "compatibility": "Les Cancers pourront comprendre ta frustration, mais les Poissons risquent d'amplifier la confusion. Fais attention à qui tu te fies.",
+    "recommendation": "La vengeance est un plat qui se mange froid, mais parfois, il ne faut juste pas y toucher."
   },
   {
     "slug": "sagittaire",
     "signe": "Sagittaire",
-    "eloCosmique": "2800 – Excellente vibe, toutes les planètes s'alignent pour le top frag.",
-    "prediction": "L'aventure t'appelle et cette fois, elle est pleine de succès ! Tes moves audacieux se transformeront en plays légendaires, tes tirs imprécis deviendront des headshots et tes prises de décision impulsives mèneront à la victoire. Le chemin vers le top est clair, alors galope vers la gloire sans te retourner.",
-    "compatibility": "Les Lions partageront ta soif de conquête et les Béliers te donneront l'élan nécessaire.",
-    "recommendation": "L'horizon est dégagé, mais même le plus grand archer doit savoir quand recharger son carquois."
+    "eloCosmique": "1800 – Journée incertaine, ton optimisme sera testé.",
+    "prediction": "Tes tentatives d'engager le combat ou de prendre l'initiative seront parfois mal comprises, laissant tes alliés en plan ou te propulsant seul face à une équipe adverse au complet. Les aventures en territoire ennemi risquent de te coûter cher, mais une ou deux actions héroïques pourraient tout de même éclater. C'est une journée en montagnes russes.",
+    "compatibility": "Les Lions t'inciteront à l'action, tandis que les Béliers partageront ton enthousiasme pour l'offensive. Attention aux excès.",
+    "recommendation": "L'exploration est passionnante, mais n'oublie pas le chemin du retour."
   },
   {
     "slug": "capricorne",
     "signe": "Capricorne",
-    "eloCosmique": "1050 – Journée incertaine, chaque victoire sera une conquête.",
-    "prediction": "La montagne de la difficulté sera plus raide que d'habitude. Chaque partie sera une bataille acharnée, où la victoire ne tiendra qu'à un fil. Tes coéquipiers manqueront de discipline, et les objectifs semblent toujours être hors de portée. Prépare-toi à une longue et laborieuse ascension.",
-    "compatibility": "Les Vierges t'aideront à structurer ton approche et les Taureaux t'offriront un soutien solide face à l'adversité.",
-    "recommendation": "La persévérance est ta meilleure arme, mais même les héros ont besoin d'un camp de base."
+    "eloCosmique": "2300 – Bonne vibe, la persévérance porte ses fruits.",
+    "prediction": "Ta rigueur et ta discipline te permettront de naviguer même les parties les plus chaotiques. Les objectifs seront capturés avec méthode, et tes stratégies à long terme paieront, même si tes alliés ne le réalisent qu'après coup. Ne te laisse pas distraire par le désordre ambiant, ton chemin est clair. La victoire se construit patiemment.",
+    "compatibility": "Les Vierges apprécieront ta planification, et les Taureaux t'offriront un ancrage solide.",
+    "recommendation": "La victoire se bâtit pierre par pierre, ne lâche rien."
   },
   {
     "slug": "verseau",
     "signe": "Verseau",
-    "eloCosmique": "2100 – Bonne vibe, l'innovation sera récompensée.",
-    "prediction": "Ton esprit d'innovation sera ta meilleure arme. Les stratégies non conventionnelles que tu proposes trouveront un écho, et tes prises d'initiatives inattendues déstabiliseront tes adversaires. Attends-toi à des clutchs créatifs et des victoires qui sortiront de l'ordinaire. Pense en dehors de la boîte, le succès t'y attend.",
-    "compatibility": "Les Gémeaux stimulent ton ingéniosité et les Balances t'aident à juger de la pertinence de tes idées.",
-    "recommendation": "Brise les codes, mais assure-toi que tes alliés suivent le mouvement."
+    "eloCosmique": "350 – Faible, une journée à risques élevés.",
+    "prediction": "L'innovation sera mal accueillie et tes idées les plus brillantes seront ignorées ou pire, sabotées. Le système de matchmaking te lancera dans des compositions d'équipe improbables, et les tentatives de coordination vireront au dialogue de sourds. C'est le genre de journée où tes propres teammates te surprennent plus que les ennemis. Pense à la désinstallation, juste pour la blague.",
+    "compatibility": "Les Gémeaux pourraient partager ton excentricité, mais les Balances t'aideront à retrouver un peu de pragmatisme.",
+    "recommendation": "Innover c'est bien, mais parfois, le classique fait l'affaire."
   },
   {
     "slug": "poissons",
     "signe": "Poissons",
-    "eloCosmique": "600 – Faible vibe, la confusion règne et le lag guette.",
-    "prediction": "Une brume de confusion planera sur tes parties. Les informations seront erronées, tes coéquipiers agiront de manière imprévisible, et tu auras l'impression de nager à contre-courant. Les décisions importantes seront floues et le destin des parties incertain. Mieux vaut éviter les eaux troubles aujourd'hui.",
-    "compatibility": "Les Cancers comprendront ta lassitude, mais les Vierges pourraient t'offrir un peu de clarté dans le chaos.",
-    "recommendation": "Laisse le courant t'emporter vers d'autres rivages, l'océan du jeu peut attendre."
+    "eloCosmique": "1050 – Journée incertaine, tes perceptions seront brouillées.",
+    "prediction": "Tes appels d'aide seront parfois ignorés dans la confusion générale, et les cartes te sembleront plus labyrinthiques que d'habitude. Les adversaires apparaîtront là où tu ne les attendais pas, et les moments cruciaux glisseront entre tes doigts. La ligne entre la réalité et la 'lag' pourrait bien s'estomper. Une journée pour jouer en équipe si tu veux éviter les noyades solitaires.",
+    "compatibility": "Les Cancers comprendront ton besoin de soutien, mais les Scorpions pourraient te noyer dans leur intensité. Cherche le calme.",
+    "recommendation": "La fluidité est ta force, ne te perds pas dans les profondeurs."
   }
 ];

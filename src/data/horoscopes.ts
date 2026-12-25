@@ -1,99 +1,99 @@
-// Fichier auto-généré le 12/24/2026}
+// Fichier auto-généré le 12/25/2026}
 export const horoscopes = [
   {
     "slug": "belier",
     "signe": "Bélier",
     "eloCosmique": "1450 – Moyen, la journée sera une suite de décisions discutables.",
-    "prediction": "Tu foncera tête baissée dans un combat déséquilibré en pensant pouvoir carry tout le monde, avant de te rendre compte que ton équipe lootait encore au bout de la map. Ton sens de l'initiative sera confondu avec du suicide tactique, mais au moins, tu auras essayé.",
-    "compatibility": "Lion et Sagittaire partagent ton énergie, mais attention à l'impulsivité combinée qui transformera chaque escarmouche en désastre.",
-    "recommendation": "Parfois, reculer de deux pas est la seule façon de ne pas mourir bêtement dans la zone."
+    "prediction": "Tu foncera tête baissée dans un combat déséquilibré dès la première minute, persuadé que tes réflexes suffiront. Ton équipe se demandera pourquoi tu as rushé au milieu de nulle part alors que le cercle se referme, mais au moins, tu auras l'air convaincant.",
+    "compatibility": "Le Lion tempérera tes ardeurs suicidaires.",
+    "recommendation": "Parfois, reculer pour mieux sauter n'est pas de la lâcheté, c'est de la survie."
   },
   {
     "slug": "taureau",
     "signe": "Taureau",
-    "eloCosmique": "850 – Faible, la journée s'annonce longue et pleine de frustration.",
-    "prediction": "Tu resteras obstinément retranché sur la même position pendant que tes adversaires contourneront toute la carte pour te surprendre par derrière. Tes lancers de compétences frôleront la perfection sans jamais toucher, et ton inventaire sera plein d'objets inutiles que tu refuseras de troquer.",
-    "compatibility": "Vierge t'aidera à structurer ton positionnement, tandis que Capricorne t'évitera de lâcher des insultes dans le chat textuel.",
-    "recommendation": "Rester ancré est une qualité, sauf quand la tempête approche de ton toit."
+    "eloCosmique": "850 – Faible, ta lenteur légendaire va irriter tes coéquipiers.",
+    "prediction": "Tu prendras tout ton temps pour looter la maison la plus isolée de la carte pendant que ton équipe se fait décimer de l'autre côté. Tu arriveras enfin sur les lieux du drame pour constater que le dernier adversaire t'attendait sagement avec son meilleur fusil à pompe.",
+    "compatibility": "La Vierge partagera ta rigueur, mais pas ta lenteur.",
+    "recommendation": "Laisse ce chargeur violet et cours sauver tes amis, ils en ont besoin."
   },
   {
     "slug": "gemeaux",
     "signe": "Gémeaux",
-    "eloCosmique": "1920 – Moyen, le doute plane entre le génie et le grand n'importe quoi.",
-    "prediction": "Tu changeras d'arme et de stratégie toutes les deux minutes, incapable de te décider entre ruser ou foncer dans le tas. Tes coéquipiers ne sauront jamais si tu fais une diversion brillante ou si tu as simplement déco en plein milieu d'un teamfight.",
-    "compatibility": "Verseau comprendra tes choix chaotiques, et Balance t'aidera à retrouver un semblant de stabilité dans les tirs.",
-    "recommendation": "Choisis une option et tiens-t'y, même si elle mène tout droit vers l'écran de défaite."
+    "eloCosmique": "2100 – Bonne, ta polyvalence fera des miracles aujourd'hui.",
+    "prediction": "Capable de placer un sort décisif tout en gérant le flanc opposé et en pingant l'ennemi invisible, tu seras partout à la fois. Tes adversaires douteront de ta santé mentale face à tant d'agitation, mais tes scores parleront pour toi.",
+    "compatibility": "La Balance t'aidera à maintenir cet équilibre fragile.",
+    "recommendation": "Garde cette énergie, mais n'oublie pas de respirer entre deux respawns."
   },
   {
     "slug": "cancer",
     "signe": "Cancer",
-    "eloCosmique": "620 – Faible, les larmes ne changeront rien au matchmaking.",
-    "prediction": "Tu encaisseras les remarques de tes alliés toxiques comme des coups de poignard en plein cœur, au point de vouloir altérer ta zone de confort et changer de jeu. Chaque bruit de pas lointain te fera sursauter, et tu finiras par fuir le moindre affrontement direct.",
-    "compatibility": "Poissons saura apaiser ta sensibilité avec des silences complices et bienveillants.",
-    "recommendation": "Ferme le jeu, va boire un verre d'eau et laisse les autres s'énerver tout seuls."
+    "eloCosmique": "400 – Faible, la sensibilité excessive ne fait pas bon ménage avec le chat vocal.",
+    "prediction": "Un seul commentaire un peu trop direct de ton coéquipier suffira à te faire passer en mode pacifiste complet. Tu passeras le reste de la partie à cacher ton personnage dans un buisson en espérant que le problème se règle tout seul.",
+    "compatibility": "Le Poisson comprendra ton besoin de silence et de réconfort.",
+    "recommendation": "Mute le chat vocal et profite du paysage, personne ne t'en voudra."
   },
   {
     "slug": "lion",
     "signe": "Lion",
-    "eloCosmique": "2750 – Excellente, la gloire t'attend au coin du bois.",
-    "prediction": "Tu enchaîneras les actions d'éclat sous le regard admiratif de tes coéquipiers qui se demanderont quel entraînement secret tu as suivi. Même tes tirs les plus improbables feront mouche, et ta capacité à renverser une situation compromise relèvera du miracle cosmique.",
-    "compatibility": "Bélier et Sagittaire formeront avec toi une avant-garde que rien ne pourra arrêter.",
-    "recommendation": "Savoure la victoire sans trop rabaisser ceux qui n'ont pas ton talent."
+    "eloCosmique": "2750 – Excellente, le spectacle sera à la hauteur de ton ego.",
+    "prediction": "Chaque action sera un chef-d'œuvre visuel et tu enchaineras les tirs parfaits sous les yeux ébahis de tes spectateurs virtuels. Le jeu lui-même semblera vouloir récompenser ta prestance en te plaçant les meilleures armes sur ton chemin.",
+    "compatibility": "Le Sagittaire célébrera tes victoires avec autant de bruit que toi.",
+    "recommendation": "Profite de la lumière, mais n'oublie pas que la roue tourne vite."
   },
   {
     "slug": "vierge",
     "signe": "Vierge",
-    "eloCosmique": "2100 – Bonne, la précision chirurgicale sera de mise.",
-    "prediction": "Ton calcul du timing des recharges et du placement des zones de dégâts sera si parfait qu'il agacera l'équipe adverse. Tu pointeras chaque erreur de positionnement de tes alliés avec une froideur mathématique, mais force est de constater que tes plans fonctionneront à merveille.",
-    "compatibility": "Taureau t'apportera la solidité nécessaire pour tenir ta ligne sans broncher.",
-    "recommendation": "Laisse passer quelques erreurs de tes coéquipiers, la perfection absolue n'existe pas en ranked."
+    "eloCosmique": "1900 – Moyen, la perfection est un idéal inaccessible aujourd'hui.",
+    "prediction": "Tu calculeras le moindre dégât et le timing de chaque compétence avec une précision chirurgicale, mais un bug improbable viendra gâcher ton plan parfait. Tu finiras par rédiger mentalement une lettre de plainte aux développeurs.",
+    "compatibility": "Le Capricorne partagera ton amour des stratégies bien ficelées.",
+    "recommendation": "Laisse un peu de place à l'improvisation, le chaos a parfois du bon."
   },
   {
     "slug": "balance",
     "signe": "Balance",
-    "eloCosmique": "1250 – Moyen, l'équilibre entre la victoire et la défaite sera précaire.",
-    "prediction": "Tu passeras plus de temps à essayer de calmer les disputes dans le chat vocal qu'à surveiller tes arrières. Tes performances oscilleront entre des phases de support irréprochables et des moments d'hésitation fatals au moment de valider une elimination.",
-    "compatibility": "Gémeaux t'offrira une diversion bienvenue pendant que tu pèseras le pour et le contre.",
-    "recommendation": "Prends une décision rapide, même imparfaite, plutôt que d'attendre le timing idéal."
+    "eloCosmique": "1200 – Moyen, l'hésitation te perdra dans les moments critiques.",
+    "prediction": "Incapable de choisir entre défendre l'objectif ou fuir vers la zone de sécurité, tu resteras planté au milieu du chemin à peser le pour et le contre. Un sniper embusqué se chargera de prendre la décision à ta place.",
+    "compatibility": "Le Gémeaux tranchera dans le vif pour t'éviter de trop réfléchir.",
+    "recommendation": "Un mauvais choix immédiat vaut mieux qu'un bon choix trop tardif."
   },
   {
     "slug": "scorpion",
     "signe": "Scorpion",
-    "eloCosmique": "2350 – Bonne, la vengeance sera douce et stratégique.",
-    "prediction": "Tu identifieras rapidement le joueur adverse qui se croit intouchable pour en faire ta cible personnelle toute la partie. Ton jeu de position et ton sens de l'embuscade transformeront chaque recoin de la carte en piège mortel pour tes ennemis.",
-    "compatibility": "Capricorne partagera ton sens de la discipline et de la froide efficacité.",
-    "recommendation": "Garde ton sang-froid et ne laisse pas la rancœur dicter chacun de tes mouvements."
+    "eloCosmique": "2300 – Bonne, ta rancune sera ta meilleure source de motivation.",
+    "prediction": "Ayant repéré le joueur qui t'a humilié lors de la partie précédente, tu passeras toute la session à le traquer méthodiquement. Ta vengeance sera froide, silencieuse et redoutablement efficace.",
+    "compatibility": "Le Taureau t'offrera la stabilité nécessaire pour mener ta vendetta.",
+    "recommendation": "Canalise cette intensité dans le jeu et non dans tes messages privés."
   },
   {
     "slug": "sagittaire",
     "signe": "Sagittaire",
-    "eloCosmique": "1800 – Moyen, l'aventure l'emporte sur la sagesse.",
-    "prediction": "Tu courras après chaque bruit de tir sur la carte, te jetant au milieu de combats qui ne te regardent pas du tout. Ton optimisme légendaire te fera croire que tu peux gagner un duel à un contre trois avec un pistolet rouillé et demi-chargeur.",
-    "compatibility": "Lion et Bélier te suivront dans tes folies, pour le meilleur et surtout pour le pire.",
-    "recommendation": "Conserve tes munitions pour des moments où tu as vraiment une chance de t'en sortir."
+    "eloCosmique": "1750 – Moyen, ton optimisme frôlera l'inconscience.",
+    "prediction": "Tenter un saut périlleux pour éliminer le dernier ennemi avec une arme ridicule te semblera être une excellente idée sur le moment. Le résultat sera visuellement hilarant pour tes spectateurs, mais beaucoup moins pour ton classement.",
+    "compatibility": "Le Bélier se joindra à toi dans cette folie passagère.",
+    "recommendation": "L'audace est belle, mais un peu de couverture ne fait jamais de mal."
   },
   {
     "slug": "capricorne",
     "signe": "Capricorne",
-    "eloCosmique": "2600 – Excellente, le travail et la rigueur paient enfin.",
-    "prediction": "Ton ascension vers les rangs supérieurs se fera sans un bruit, guidée par une efficacité redoutable et une gestion parfaite des ressources. Tu éviteras tous les pièges tendus par les impatients et tu concluras les parties avec le calme d'un professionnel aguerri.",
-    "compatibility": "Vierge et Scorpion t'aideront à maintenir un niveau de concentration maximal jusqu'à la dernière seconde.",
-    "recommendation": "Continue sur cette lancée méthodique, mais pense à détendre tes poignards de temps en temps."
+    "eloCosmique": "2900 – Excellente, le travail méthodique portera enfin ses fruits.",
+    "prediction": "Tu montreras à tous la signification exacte du mot efficacité en gérant chaque phase de la partie avec une froideur glaciale. Tes coéquipiers se contenteront de suivre tes ordres silencieux pendant que tu engrangeras les points.",
+    "compatibility": "La Vierge t'aidera à maintenir ce niveau d'exigence sans faille.",
+    "recommendation": "Prends quand même le temps de sourire, c'est bon pour la santé."
   },
   {
     "slug": "verseau",
     "signe": "Verseau",
-    "eloCosmique": "1100 – Moyen, tes idées révolutionnaires dérouteront ton équipe.",
-    "prediction": "Tu tenteras des stratégies tellement alambiquées que tes alliés n'y comprendront absolument rien et finiront par mourir par incompréhension. Tes équipements exotiques et tes choix de placement surprendre autant tes ennemis que tes propres partenaires.",
-    "compatibility": "Gémeaux saura apprécier ton inventivité, même quand elle mène à la catastrophe.",
-    "recommendation": "Reviens aux fondamentaux si tu veux éviter de passer pour un troll involontaire."
+    "eloCosmique": "1100 – Moyen, tes stratégies incompréhensibles surprendront tout le monde.",
+    "prediction": "Tu tenteras une approche tactique tellement avant-gardiste que même ton équipe ne comprendra pas ce que tu fais. Tu finiras par réussir un coup de génie absolu, mais juste après avoir offert la victoire à l'adversaire par inattention.",
+    "compatibility": "La Balance saura décoder ta logique alternative.",
+    "recommendation": "Parfois, appliquer les bases est plus efficace que réinventer la roue."
   },
   {
     "slug": "poissons",
     "signe": "Poissons",
-    "eloCosmique": "450 – Faible, tu seras dans ton monde pendant que le nexus explosera.",
-    "prediction": "Tu erreras sur la carte en contemplant les décors ou en essayant de comprendre le lore du jeu pendant que l'équipe adverse enchaînera les objectifs. Tes réflexes seront aux abonnés absents, et tu te feras surprendre par des pièges visibles depuis l'espace.",
-    "compatibility": "Cancer veillera sur ton sommeil virtuel et t'empêchera de t'endormir face à l'écran.",
-    "recommendation": "Il est grand temps de fermer le jeu et d'aller prendre un grand bol d'air frais."
+    "eloCosmique": "650 – Faible, tu seras complètement dans la lune aujourd'hui.",
+    "prediction": "Tu passeras plus de temps à admirer les décors et à écouter l'ambiance sonore qu'à surveiller ta minimap. Les ennemis arriveront toujours par surprise, comme s'ils venaient d'une dimension parallèle.",
+    "compatibility": "Le Cancer veillera sur toi pendant que tu rêveras éveillé.",
+    "recommendation": "Décroche un peu des écrans et va prendre l'air, le monde réel t'attend."
   }
 ];
